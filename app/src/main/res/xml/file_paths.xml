@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 只把「临时打开」的缓存目录暴露给外部应用：容器里的文件先复制到这里再交给系统应用 -->
+<paths>
+    <cache-path
+        name="open"
+        path="open/" />
+</paths>

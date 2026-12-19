@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light 主题：应用与 WebView 都按浅色渲染，dsh 界面才会是蓝白而不是黑色 -->
+    <style name="Theme.Hermes" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <!-- 冷启动先显示品牌画面，避免闪一下 -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+</resources>

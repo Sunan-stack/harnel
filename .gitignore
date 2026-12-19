@@ -1,0 +1,31 @@
+# Gradle / Android 构建产物
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# 签名证书与口令
+keystore/
+keystore.properties
+*.jks
+*.keystore
+
+# 大型二进制资产与安装包（源码仓库不包含，APK 走 GitHub Releases）
+dist/
+app/src/*/assets/rootfs/
+app/src/main/assets/agent/
+app/src/main/assets/office/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 系统与缓存
+.DS_Store
+Thumbs.db
+.trae/
+.screenshots/
+*.log
+*.tmp
